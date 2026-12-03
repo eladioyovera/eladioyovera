@@ -1,34 +1,63 @@
-<h1 align="center">Hi 👋, I'm Eladio Yovera</h1>
-<h3 align="center">A passionate Solutions Architect</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1708950/screenshots/4188877/developer_med.gif">
+<h1 align="center">Eladio Yovera</h1>
+<h3 align="center">Cloud Solutions Architect · Data & AI</h3>
+<p align="center">Technical Lead @ IDATA Global · Medellín, Colombia</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=eladioyovera&label=Profile%20views&color=0e75b6&style=flat" alt="eladioyovera" /> </p>
-
-- 🔭 I’m currently working on **ETL Process - Retail & Bank**
-
-- 🌱 I’m currently learning **Cloud Providers**
-
-- 👨‍💻 All of my projects are available at [https://github.com/eladioyovera](https://github.com/eladioyovera)
-
-- 💬 Ask me about **Data driven, DataOps, Cloud Providers**
-
-- 📫 How to reach me **eladio.yovera7@gmail.com**
-
-- 📄 Know about my experiences :Professional with knowledge in programming languages, SQL and NoSQL databases, ETL data pipeline, BigData frameworks, cloud computing, data warehouse and data lake.
-
-- ⚡ Fun fact **I think I am funny**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/eladio-yovera" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="eladio-yovera" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://linkedin.com/in/eladio-yovera"><img src="https://img.shields.io/badge/LinkedIn-eladio--yovera-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:eyovera.y@gmail.com"><img src="https://img.shields.io/badge/Email-eyovera.y%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://cassandra.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_cassandra/apache_cassandra-icon.svg" alt="cassandra" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://hadoop.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="hadoop" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.scala-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scala/scala-original.svg" alt="scala" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=eladioyovera&show_icons=true&locale=en&layout=compact" alt="eladioyovera" /></p>
+### About me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=eladioyovera&show_icons=true&locale=en" alt="eladioyovera" /></p>
+I design and govern enterprise **data and AI platforms** on **Azure, Databricks and Microsoft Fabric**, with multi-cloud experience across Azure, GCP and AWS. 5+ years in data & AI, 3+ years leading architecture and multidisciplinary teams.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=eladioyovera&" alt="eladioyovera" /></p>
+- 🏗️ **Architect & Tech Lead** at IDATA Global: lakehouse platforms, data governance, MLOps and GenAI solutions for corporate clients
+- 🤖 **GenAI & AI agents**: RAG and agent solutions with OpenAI / Azure OpenAI, Anthropic and Gemini on Azure AI Foundry and Databricks Mosaic AI
+- 🎓 **Instructor** at Datapath: LangChain & LangGraph, n8n, Azure AI Engineer and Databricks AI Engineer programs
+- 💬 Ask me about **lakehouse architecture, data governance, MLOps and AI agents**
 
+### Certifications
+
+- Microsoft Certified: **Azure Solutions Architect Expert (AZ-305)**
+- **Databricks** Certified Data Engineer Associate
+- Microsoft Certified: **Fabric Data Engineer Associate (DP-700)**
+- **AWS** Certified Cloud Practitioner
+
+### Tech stack
+
+**Cloud & data platforms**<br/>
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-117865?style=flat)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat)
+
+**GenAI & agents**<br/>
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-000000?style=flat)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
+
+**Engineering & MLOps**<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat&logo=terraform&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat)
+
+**Data & BI**<br/>
+![Unity Catalog](https://img.shields.io/badge/Unity%20Catalog-FF3621?style=flat)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white)
+![Cosmos DB](https://img.shields.io/badge/Cosmos%20DB-0078D4?style=flat)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat)
